@@ -1,7 +1,7 @@
 # 🚀 NextLaunch AI™ — Next.js 15 + React 19 Clean SaaS Starter Boilerplate
 
 > **Modern App Router Foundation for Indie Hackers & Full-Stack Developers**  
-> *Pro Edition (Supabase Auth + Stripe Billing + Gemini 2.0 Streaming):* [Get NextLaunch Pro ($49) ↗](https://notionmaster001.gumroad.com/l/wyovt) · *Live Portal:* [notion-master-showcase.vercel.app](https://notion-master-showcase.vercel.app/product/nextlaunch-ai)
+> *Pro Edition (Supabase Auth + Stripe Billing + Gemini 2.0 Streaming):* [Get NextLaunch Pro ($49) ↗](https://notionmaster001.gumroad.com/l/wyovt) · *Live Portal:* [notion-master-showcase-two.vercel.app](https://notion-master-showcase-two.vercel.app/product/nextlaunch-ai)
 
 ---
 
@@ -52,7 +52,7 @@ Stop spending 40+ hours wiring authentication, database row-level security, and 
 | **Commercial License** | MIT | **✅ Unlimited Commercial Deployments** |
 
 👉 **[Get NextLaunch AI™ Pro on Gumroad ($49) ↗](https://notionmaster001.gumroad.com/l/wyovt)**  
-👉 **[Test Interactive Dashboard Demo on Showcase Portal ↗](https://notion-master-showcase.vercel.app/product/nextlaunch-ai)**
+👉 **[Test Interactive Dashboard Demo on Showcase Portal ↗](https://notion-master-showcase-two.vercel.app/product/nextlaunch-ai)**
 
 ---
 
